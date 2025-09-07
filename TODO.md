@@ -1,0 +1,4 @@
+- [ ] Query Engine
+- [ ] Indexing (B+ Tree)
+- [ ] ACID Support
+- [ ] CLI Interface
